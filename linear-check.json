@@ -1,0 +1,50 @@
+{
+  "intervals_outward": {
+    "I6": [
+      "0.103596960662",
+      "0.103596963943"
+    ],
+    "C0": [
+      "0.053993202750",
+      "0.053993202751"
+    ],
+    "cost_coefficient_times_I6_plus_C0": [
+      "0.613323879227",
+      "0.613323891993"
+    ],
+    "required_margin": [
+      "0.613705638880",
+      "0.613705638881"
+    ],
+    "I6_plus_28_over_25_C0": [
+      "0.164069347742",
+      "0.164069351023"
+    ],
+    "coefficient_times_improved_lower_bound": [
+      "0.638540164187",
+      "0.638540176953"
+    ],
+    "three_factor_v": [
+      "0.539430672057",
+      "0.544405164379"
+    ],
+    "J": [
+      "0.672344052930",
+      "0.672344052931"
+    ],
+    "amplitude_cap_using_0.539": [
+      "3.305108209450",
+      "3.305108209451"
+    ],
+    "reciprocal_4_times_236_times_J": [
+      "0.001575565410",
+      "0.001575565411"
+    ]
+  },
+  "finite_kernel_tests": {
+    "odd": 5639,
+    "four": 811,
+    "six_wedge": 504
+  },
+  "scope": "Exact numerical enclosures and finite sign examples only. No prime-density assertion."
+}
